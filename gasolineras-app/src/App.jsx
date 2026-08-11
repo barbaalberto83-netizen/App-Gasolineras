@@ -2,7 +2,7 @@
 // durante la ejecución de la aplicación.
 import { useState } from "react";
 // Función que realiza la petición a la API REST.
-import { obtenerGasolineras } from "./services/api";
+import { obtenerGasolineras } from "./Services/api";
 // Componente encargado de mostrar las tarjetas de resultados.
 import Resultados from "./components/Resultados";
 // Función que calcula la distancia entre dos coordenadas.
