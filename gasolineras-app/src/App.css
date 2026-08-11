@@ -1,0 +1,725 @@
+/* =========================================================
+   ESTILOS GENERALES
+   ========================================================= */
+
+/* 
+   box-sizing: border-box hace que el padding y el borde
+   formen parte del tamaño total de los elementos.
+*/
+* {
+  box-sizing: border-box;
+}
+
+
+/*
+   Estilos generales del cuerpo de la página.
+*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+}
+
+
+/*
+   Contenedor principal de toda la aplicación.
+*/
+.app {
+  min-height: 100vh;
+}
+
+
+/* =========================================================
+   ENCABEZADO
+   ========================================================= */
+
+/*
+   Encabezado principal de la aplicación.
+*/
+header {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+
+/*
+   Título principal.
+*/
+header h1 {
+  margin: 0 0 10px;
+  font-size: 42px;
+}
+
+
+/*
+   Texto descriptivo debajo del título.
+*/
+header p {
+  margin: 0;
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================= */
+
+/*
+   Contenedor donde se encuentra el buscador
+   y los resultados.
+*/
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+
+/* =========================================================
+   SECCIÓN DE BÚSQUEDA
+   ========================================================= */
+
+/*
+   Tarjeta blanca que contiene los controles
+   de búsqueda.
+*/
+.buscador {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 30px;
+
+  /* Sombra ligera para separar la tarjeta
+     del fondo de la página. */
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+/*
+   Título de la sección de búsqueda.
+*/
+.buscador h2 {
+  margin-top: 0;
+}
+
+
+/*
+   Separación entre los botones de la sección
+   de búsqueda.
+*/
+.buscador button {
+  margin: 5px;
+}
+
+
+/* =========================================================
+   BOTONES
+   ========================================================= */
+
+/*
+   Estilo general de los botones.
+*/
+button {
+  background: #2563eb;
+  color: white;
+
+  border: none;
+
+  padding: 12px 24px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+
+/*
+   Cambiamos el color del botón cuando
+   el usuario coloca el cursor sobre él.
+*/
+button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =========================================================
+   FILTRO DE RADIO
+   ========================================================= */
+
+/*
+   Contenedor del selector de distancia.
+*/
+.filtro-radio {
+  margin-top: 20px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+/*
+   Texto "Radio de búsqueda".
+*/
+.filtro-radio label {
+  font-weight: bold;
+}
+
+
+/*
+   Lista desplegable del radio.
+*/
+.filtro-radio select {
+  padding: 8px 12px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 6px;
+
+  font-size: 15px;
+
+  background: white;
+}
+
+
+/* =========================================================
+   FILTRO DE COMBUSTIBLE
+   ========================================================= */
+
+/*
+   Contenedor del selector de combustible.
+*/
+.filtro-combustible {
+  margin-top: 15px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+/*
+   Texto del selector.
+*/
+.filtro-combustible label {
+  font-weight: bold;
+}
+
+
+/*
+   Lista desplegable de combustibles.
+*/
+.filtro-combustible select {
+  padding: 8px 12px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 6px;
+
+  font-size: 15px;
+
+  background: white;
+}
+
+
+/* =========================================================
+   UBICACIÓN MANUAL
+   ========================================================= */
+
+/*
+   Contenedor donde el usuario puede introducir
+   manualmente latitud y longitud.
+*/
+.ubicacion-manual {
+  margin: 25px auto;
+
+  padding: 20px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 10px;
+
+  max-width: 700px;
+}
+
+
+/*
+   Título de la sección de ubicación manual.
+*/
+.ubicacion-manual h3 {
+  margin-top: 0;
+
+  margin-bottom: 20px;
+}
+
+
+/*
+   Contenedor de los campos de latitud y longitud.
+*/
+.campos-coordenadas {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  margin-bottom: 20px;
+}
+
+
+/*
+   Cada grupo de campo se organiza
+   verticalmente.
+*/
+.campos-coordenadas div {
+  display: flex;
+
+  flex-direction: column;
+
+  text-align: left;
+}
+
+
+/*
+   Etiquetas de latitud y longitud.
+*/
+.campos-coordenadas label {
+  margin-bottom: 5px;
+
+  font-weight: bold;
+}
+
+
+/*
+   Campos donde el usuario introduce
+   las coordenadas.
+*/
+.campos-coordenadas input {
+  padding: 10px;
+
+  width: 180px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 6px;
+
+  font-size: 15px;
+}
+
+
+/*
+   Separación del botón de coordenadas.
+*/
+.ubicacion-manual button {
+  margin-top: 5px;
+}
+
+
+/* =========================================================
+   UBICACIÓN SELECCIONADA
+   ========================================================= */
+
+/*
+   Tarjeta donde mostramos la latitud y longitud
+   que utilizará la aplicación.
+*/
+.ubicacion {
+  margin-top: 20px;
+
+  padding: 15px;
+
+  background: #eef6ff;
+
+  border-radius: 8px;
+}
+
+
+/*
+   Eliminamos márgenes innecesarios de los
+   párrafos de ubicación.
+*/
+.ubicacion p {
+  margin: 5px 0;
+}
+
+
+/* =========================================================
+   RESULTADOS
+   ========================================================= */
+
+/*
+   Título de la sección de resultados.
+*/
+.resultados h2 {
+  text-align: center;
+
+  margin-bottom: 20px;
+}
+
+
+/*
+   Contenedor que organiza las tarjetas
+   de las gasolineras en forma de cuadrícula.
+*/
+.lista-gasolineras {
+  display: grid;
+
+  /*
+     Las columnas se adaptan automáticamente
+     al tamaño de la pantalla.
+  */
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(280px, 1fr)
+    );
+
+  gap: 20px;
+}
+
+
+/* =========================================================
+   TARJETA DE GASOLINERA
+   ========================================================= */
+
+/*
+   Tarjeta individual de cada gasolinera.
+*/
+.gasolinera-card {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.08);
+
+  /*
+     Permite realizar una pequeña animación
+     cuando el cursor pasa sobre la tarjeta.
+  */
+  transition:
+    transform 0.2s;
+}
+
+
+/*
+   Elevamos ligeramente la tarjeta
+   cuando el usuario pasa el cursor.
+*/
+.gasolinera-card:hover {
+  transform: translateY(-3px);
+}
+
+
+/*
+   Nombre de la gasolinera.
+*/
+.gasolinera-card h3 {
+  margin-top: 0;
+
+  color: #1f2937;
+}
+
+
+/*
+   Información contenida dentro de la tarjeta.
+*/
+.gasolinera-card p {
+  margin: 10px 0;
+
+  color: #4b5563;
+}
+
+
+/* =========================================================
+   GASOLINERA MÁS CERCANA
+   ========================================================= */
+
+/*
+   Tarjeta especial que destacará
+   la gasolinera más cercana.
+*/
+.gasolinera-cercana {
+  background: #fff7d6;
+
+  border: 2px solid #f0c419;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  margin: 0 auto 30px;
+
+  max-width: 700px;
+
+  box-shadow:
+    0 3px 10px rgba(0, 0, 0, 0.08);
+
+  text-align: center;
+}
+
+
+/*
+   Título de la tarjeta de gasolinera cercana.
+*/
+.gasolinera-cercana h3 {
+  margin-top: 0;
+
+  font-size: 24px;
+}
+
+
+/*
+   Nombre de la gasolinera más cercana.
+*/
+.gasolinera-cercana h4 {
+  font-size: 21px;
+
+  margin: 15px 0;
+}
+
+
+/*
+   Información de la gasolinera cercana.
+*/
+.gasolinera-cercana p {
+  margin: 8px 0;
+}
+
+
+/* =========================================================
+   MENSAJE DE CARGA
+   ========================================================= */
+
+/*
+   Mensaje que aparece mientras
+   consultamos la API.
+*/
+.mensaje {
+  text-align: center;
+
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   MENSAJES DE ERROR
+   ========================================================= */
+
+/*
+   Caja donde mostramos errores
+   al usuario.
+*/
+.error {
+  background: #fee2e2;
+
+  color: #991b1b;
+
+  padding: 15px;
+
+  border-radius: 8px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   DISEÑO RESPONSIVO
+   ========================================================= */
+
+/*
+   Estas reglas se aplican cuando la pantalla
+   es relativamente pequeña, por ejemplo
+   un teléfono móvil.
+*/
+@media (max-width: 600px) {
+
+  /*
+     Colocamos los campos de coordenadas
+     uno debajo del otro.
+  */
+  .campos-coordenadas {
+    flex-direction: column;
+
+    align-items: center;
+  }
+
+
+  /*
+     Hacemos los campos un poco más grandes
+     para facilitar su uso en dispositivos móviles.
+  */
+  .campos-coordenadas input {
+    width: 250px;
+  }
+
+
+  /*
+     Reducimos el tamaño del título
+     en pantallas pequeñas.
+  */
+  header h1 {
+    font-size: 32px;
+  }
+
+
+  /*
+     Ajustamos el ancho del contenido.
+  */
+  main {
+    width: 95%;
+  }
+}
+/* =========================================================
+   DESTACAR GASOLINERA MÁS CERCANA
+   ========================================================= */
+.gasolinera-cercana {
+  display: block !important;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: #fff7d6;
+  border: 3px solid #f0c419;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.gasolinera-cercana h3 {
+  margin: 0 0 15px;
+
+  font-size: 25px;
+
+  color: #92400e;
+}
+.gasolinera-cercana h4 {
+  margin: 10px 0;
+
+  font-size: 22px;
+}
+.gasolinera-cercana p {
+  margin: 8px 0;
+}
+/* =========================================================
+   GASOLINERA MÁS BARATA
+   ========================================================= */
+
+/*
+   Tarjeta utilizada para destacar
+   la gasolinera con el precio más bajo.
+*/
+.gasolinera-barata {
+  background: #e8f8ed;
+
+  border: 3px solid #22c55e;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  margin: 0 auto 30px;
+
+  max-width: 700px;
+
+  text-align: center;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+/*
+   Título de la tarjeta.
+*/
+.gasolinera-barata h3 {
+  margin: 0 0 15px;
+
+  font-size: 25px;
+
+  color: #166534;
+}
+
+
+/*
+   Nombre de la gasolinera.
+*/
+.gasolinera-barata h4 {
+  margin: 10px 0;
+
+  font-size: 22px;
+}
+
+
+/*
+   Información de la gasolinera.
+*/
+.gasolinera-barata p {
+  margin: 8px 0;
+}
+/* =====================================================
+   BOTÓN CÓMO LLEGAR
+   ===================================================== */
+
+.boton-ruta {
+  display: block;
+
+  margin: 18px auto 5px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background-color: #2563eb;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+/* Efecto al pasar el mouse */
+
+.boton-ruta:hover {
+
+  background-color: #1d4ed8;
+
+  transform: translateY(-2px);
+}
+
+
+/* Efecto al presionar */
+
+.boton-ruta:active {
+
+  transform: translateY(0);
+
+}
